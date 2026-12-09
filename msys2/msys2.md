@@ -22,7 +22,7 @@ pacman -Syu
 a、安装某个新包   pacman -S 包名
 
 
-b、查找某个新包   pacman -Ss 包名
+b、查找某个包   pacman -Ss 包名
 ```
 
 
