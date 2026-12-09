@@ -15,24 +15,36 @@
 # 2、安装 miniconda
 ```
 
-All Users ->设置好安装的路径 -> 设置好高级选项（主要设置环境变量）
+All Users ->设置好安装的路径 -> 设置高级选项（主要设置环境变量, 最新版本已经没有了）
 
 默认勾选1 create shortcuts
 
-最新版本已经没有设置高级选项了，安装完成后需要自己手工将 D:\Local\miniconda3， D:\Local\miniconda3\Scripts 设置到PATH环境变量中
+安装完成后需要自己手工将 D:\Local\miniconda3\condabin， D:\Local\miniconda3\Scripts 设置到PATH环境变量中
 ```
+
+
+# 3、修改镜像
+```
+修改安装目录下的 .condarc 文件
+
+channels:
+  - conda-forge
+  - nodefaults
+custom_channels:
+  conda-forge: https://mirrors.ustc.edu.cn/anaconda/cloud
+  bioconda: https://mirrors.ustc.edu.cn/anaconda/cloud
+show_channel_urls: true
+
+```
+
+
 
 # 3、创建一个虚拟环境
 ```
 
-Windows:
-set CONDA_FORCE_32BIT=1
+conda create -n py3_8_10env-x86 python=3.8.10 --platform win-32
 
-Linux：
-CONDA_FORCE_32BIT=1
-
-conda create -n py3_14env-x86 python=3.14
-
+--platform win-32 ：指定创建32位python
 
 ```
 
@@ -41,7 +53,7 @@ conda create -n py3_14env-x86 python=3.14
 ```
 Windows:
 
-conda activate py3_8_10env-x86
+cond
 conda deactivate
 
 Linux:
@@ -50,20 +62,27 @@ source deactivate
 
 ```
 
+# 5、删除一个虚拟环境
+```
+
+conda remove -n py3_8_10env-x86 --all
+
+
+```
+
+# 6、其他命令
+```
+安装中断后的清理命令：
+
+conda clean -i
+
+```
+
+
+
 ```
 msys2上只用windows的conda前需要执行 /D/Local/conda3mini/Scripts/conda init bash 该步骤
 ```
 
-# 5、修改镜像
-```
-修改安装目录下的 .condarc 文件
 
-channels:
-  - nodefaults
-custom_channels:
-  conda-forge: https://mirrors.ustc.edu.cn/anaconda/cloud
-  bioconda: https://mirrors.ustc.edu.cn/anaconda/cloud
-show_channel_urls: true
-
-```
 
