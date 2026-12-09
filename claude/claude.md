@@ -21,18 +21,3 @@ npm install -g @anthropic-ai/claude-code --registry=https://registry.npmmirror.c
 . ~/.claude2deepseek
 
 ```
-
-# 4、pacman 相关用法
-```
-a、安装某个新包   pacman -S 包名
-
-
-b、查找某个包   pacman -Ss 包名
-```
-
-
-# 5、bash 环境相关
-```
-vim ~/.bash_profile
-. ~/.myenv
-```
