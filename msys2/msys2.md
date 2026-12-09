@@ -24,3 +24,7 @@ a、安装某个新包   pacman -S 包名
 
 
 5、bash环境相关
+```
+vim ~/.bash_profile
+. ~/.myenv
+```
